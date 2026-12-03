@@ -35,9 +35,6 @@
     }
 }
 
-button {
-  @include button-style(danger);
-}
 
 .btn-primary {
   @include button-style(primary);

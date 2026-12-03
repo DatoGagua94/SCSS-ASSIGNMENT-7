@@ -1,12 +1,3 @@
-button {
-  padding: 12px 24px;
-  border-radius: 8px;
-  border: none;
-  cursor: pointer;
-  background-color: red;
-  color: white;
-}
-
 .btn-primary {
   padding: 12px 24px;
   border-radius: 8px;
