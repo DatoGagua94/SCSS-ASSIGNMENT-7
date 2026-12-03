@@ -1,0 +1,64 @@
+@mixin button-style($type) {
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+
+    @if $type == primary {
+        background-color: blue;
+        color: white;
+    }
+
+    @else if $type == success {
+        background-color: green;
+        color: white;
+    }
+
+    @else if $type == danger {
+        background-color: red;
+        color: white;
+    }
+
+    @else if $type == warning {
+        background-color: orange;
+        color: black;
+    }
+
+    @else if $type == info {
+        background-color: lightblue;
+        color: white;
+    }
+
+    @else {
+        background-color: gray;
+        color: black;
+    }
+}
+
+button {
+  @include button-style(danger);
+}
+
+.btn-primary {
+  @include button-style(primary);
+}
+
+.btn-success {
+  @include button-style(success);
+}
+
+.btn-danger {
+  @include button-style(danger);
+}
+
+.btn-warning {
+  @include button-style(warning);
+}
+
+.btn-info {
+  @include button-style(info);
+}
+
+.btn-test {
+  @include button-style(test);
+}
